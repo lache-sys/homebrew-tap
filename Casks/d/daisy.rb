@@ -1,6 +1,6 @@
 cask "daisy" do
-  version "1.2"
-  sha256 "79d7d22feec3f8338e5dc884f262efaea712df45f94c9080699cc3fe35dc0863"
+  version "1.3"
+  sha256 "e5fb2659d94db4a473eac02fbc589965631ef1f6595664c22aa909e615075cac"
 
   url "https://github.com/nullmoth/daisy/releases/download/v#{version}/DAISY.zip"
   name "DAISY"
